@@ -1,0 +1,7 @@
+## Custom Domain/subdomain
+Setting up a custom domain will require you to change DNS settings with your domain registrar. GitHub Help provides extensive documentation [here](https://help.github.com/articles/using-a-custom-domain-with-github-pages/). In addition, as described in the documentation, you'll need to create a new file in your JKAN repository called `CNAME` (no file extension) that contains only the domain/subdomain you intend to use (ie. `mydatacatalog.com` or `data.mycity.gov`). You can create this file using GitHub's [built-in editing](https://github.com/blog/1327-creating-files-on-github).
+
+## User/Project pages
+A free alternative is to use a [user/organization page](https://help.github.com/articles/user-organization-and-project-pages/#user--organization-pages) on GitHub pages. Instead of `<your-username>.github.io/jkan/`, your site would be available at `<your-username>.github.io`. This works well if you create a GitHub organization (such as `my-city-data`).
+
+Per [GitHub's documentation](https://help.github.com/articles/user-organization-and-project-pages/#user--organization-pages), you'll need to rename the repository `<your-username>.github.io` to activate this. In addition, you need to tell JKAN that your site no longer ends in `/jkan/` by removing the `Base URL` on the **Administration** page (or manually in the `_config.yml` file, where you'd set it to an empty string `""`).
