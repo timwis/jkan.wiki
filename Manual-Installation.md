@@ -6,7 +6,7 @@ If you'd prefer to manually install JKAN over the [guided wizard](https://jkan.i
 2) [Register an application](https://github.com/settings/applications/new) with GitHub to allow your users to sign in using their GitHub credentials.
 
 - **Application name**: Whatever your site will be called (ie. JKAN)
-- **Homepage URL** and **Authorization callback URL**: `http://<you-github-username>.github.io/jkan/`
+- **Homepage URL** and **Authorization callback URL**: `https://<you-github-username>.github.io/jkan/`
 - **Application description**: Whatever you like - users will see this when signing in to your JKAN site
 
 After clicking **Register**, you'll be given a `Client ID` and a `Client Secret`. Hang on to them for the next steps.
