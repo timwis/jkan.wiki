@@ -13,7 +13,7 @@ After clicking **Register**, you'll be given a `Client ID` and a `Client Secret`
 
 3) In order to authenticate with GitHub securely, you'll need to setup a tiny authentication server called [Gatekeeper](https://github.com/prose/gatekeeper). You can run it yourself using the documentation on its repository or use the **Deploy** button below to run it on Heroku for free. Pick an `App Name` and use the `Client ID` and `Client Secret` from Step 2. 
 
-[![Deploy Gatekeeper to Heroku](https://www.herokucdn.com/deploy/button.png)](https://dashboard.heroku.com/new?button-url=https%3A%2F%2Fgithub.com%2Fprose%2Fgatekeeper&template=https%3A%2F%2Fgithub.com%2Fprose%2Fgatekeeper)
+[![Deploy Gatekeeper to Heroku](https://www.herokucdn.com/deploy/button.png)](https://dashboard.heroku.com/new?button-url=https%3A%2F%2Fgithub.com%2Fprose%2Fgatekeeper&template=https%3A%2F%2Fgithub.com%2Fprose%2Fgatekeeper%2Ftree%2Fmaster)
 
 4) Edit the `_config.yml` file in your JKAN fork using GitHub's [built-in editing](https://help.github.com/articles/editing-files-in-your-repository/).  Put your `Client ID` from Step 2 under `github_client_id` and the URL of your Gatekeeper instance in the under `gatekeeper_host` (if you used Heroku, it will be `https://<app-name-you-picked>.herokuapp.com`).
 
